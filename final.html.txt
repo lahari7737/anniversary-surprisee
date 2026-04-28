@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Surprise 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>💖 Happy Anniversary 💖</h1>
+
+<button onclick="reveal()">Click for Final Surprise 🎁</button>
+
+<div id="msg" class="hidden">
+<p>
+Dear Amma & Nanna 💛<br><br>
+
+First of all… how are you both still tolerating each other? 😄<br><br>
+
+Jokes apart…<br>
+Your love is the reason our home feels like home.<br><br>
+
+From small fights to big smiles,<br>
+you both made everything beautiful ❤️<br><br>
+
+Thank you for being my biggest support system.<br><br>
+
+I’m really lucky to be your daughter 💕<br><br>
+
+💖 Happy Wedding Anniversary 💖
+</p>
+</div>
+
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

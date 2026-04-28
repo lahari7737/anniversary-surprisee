@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories 🎬</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="slideshow-container">
+    <img id="slide" src="photo1.jpg">
+    <div class="overlay">Some serious love story scenes 😎💕</div>
+</div>
+
+<a href="lock.html"><button>Next Surprise 🔐</button></a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

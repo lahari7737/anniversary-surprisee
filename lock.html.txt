@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret 🔐</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+    <h2>🔐 Enter Secret Code</h2>
+    <p>Hint: A special date 👀</p>
+    <input type="password" id="pass" placeholder="Enter password">
+    <button onclick="check()">Unlock ❤️</button>
+    <p id="error"></p>
+</div>
+
+<script>
+function check(){
+    let p = document.getElementById("pass").value;
+
+    if(p === "may8"){
+        window.location.href = "final.html";
+    } else {
+        document.getElementById("error").innerHTML = "Wrong password 😅 Try again!";
+    }
+}
+</script>
+
+</body>
+</html>
